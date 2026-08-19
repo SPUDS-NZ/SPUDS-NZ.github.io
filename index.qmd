@@ -75,14 +75,13 @@ Chair: Blair Robertson
 
 Associate Professor, Department of Mathematics and Statistics, University of Otago | Ōtākou Whakaihu Waka
 
-
-*TBC*
+*What do our students think about AI? I'll discuss some of the approaches I’ve taken to find out what 300-level students think about AI and how they want to use it.*
 
 ##### Speaker 2: Anne Patel
 
 Professional Teaching Fellow, Department of Statistics, University of Auckland \| Waipapa Taumata Rau
 
-*TBC*
+*I will be sharing how we set up and implement two 24 hour invigilated quizzes in STATS 100, an introductory STATS course.* 
 
 ------------------------------------------------------------------------
 
